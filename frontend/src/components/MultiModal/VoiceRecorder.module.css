@@ -1,0 +1,432 @@
+/* VoiceRecorder.module.css */
+
+.voiceRecorder {
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.recorderCard {
+  border-radius: 20px;
+  border: 1px solid rgba(102, 126, 234, 0.2);
+  box-shadow: 0 8px 32px rgba(102, 126, 234, 0.15);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.95) 0%,
+    rgba(248, 250, 255, 0.95) 100%
+  );
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.recorderHeader {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.recorderHeader h4 {
+  color: #1a202c !important;
+  margin-bottom: 8px !important;
+}
+
+.recordingControls {
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.startRecording {
+  text-align: center;
+}
+
+.recordButton {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  border: none !important;
+  height: 60px !important;
+  padding: 0 40px !important;
+  font-size: 18px !important;
+  border-radius: 30px !important;
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.25) !important;
+  transition: all 0.3s ease !important;
+}
+
+.recordButton:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 12px 35px rgba(102, 126, 234, 0.35) !important;
+}
+
+.maxDurationHint {
+  display: block;
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.activeRecording {
+  text-align: center;
+  width: 100%;
+}
+
+.recordingIndicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  gap: 12px;
+}
+
+.pulseAnimation {
+  width: 16px;
+  height: 16px;
+  background: #ff4d4f;
+  border-radius: 50%;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.recordingText {
+  color: #52c41a !important;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.liveTranscript {
+  background: rgba(82, 196, 26, 0.1);
+  border: 1px solid rgba(82, 196, 26, 0.2);
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-top: 12px;
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #52c41a !important;
+  max-width: 400px;
+  word-wrap: break-word;
+}
+
+.resetControls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.durationProgress {
+  margin: 16px 0;
+  max-width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.stopButton {
+  height: 50px !important;
+  padding: 0 32px !important;
+  font-size: 16px !important;
+  border-radius: 25px !important;
+}
+
+.playbackControls {
+  width: 100%;
+}
+
+.playbackControls .ant-space {
+  width: 100%;
+  justify-content: center;
+}
+
+.audioInfo {
+  text-align: center;
+  margin: 0 16px;
+}
+
+.audioInfo span:first-child {
+  display: block;
+  font-size: 16px;
+  color: #374151;
+}
+
+.audioDuration {
+  font-size: 12px;
+  margin-top: 4px;
+  display: block;
+}
+
+.manualTranscription {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.processingState {
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.05) 0%,
+    rgba(118, 75, 162, 0.05) 100%
+  );
+  border: 1px solid rgba(102, 126, 234, 0.2);
+  border-radius: 12px;
+  padding: 24px;
+  margin: 20px 0;
+}
+
+.processingIcon {
+  font-size: 32px;
+  color: #667eea;
+  margin-bottom: 12px;
+}
+
+.transcriptionCard {
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  border: 1px solid #60a5fa;
+  border-radius: 16px;
+  margin-top: 20px;
+  box-shadow: 0 4px 16px rgba(96, 165, 250, 0.15);
+}
+
+.transcriptionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.transcriptionHeader h5 {
+  color: #059669 !important;
+  margin: 0 !important;
+}
+
+.transcriptionText {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid #e5e7eb;
+}
+
+.transcriptContent {
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #374151;
+}
+
+.noTranscript {
+  text-align: center;
+  color: #9ca3af;
+  font-style: italic;
+}
+
+.transcriptionHint {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.errorAlert {
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+.recorderSettings {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 16px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* Microphone permission prompt */
+.permissionPrompt {
+  text-align: center;
+  padding: 40px 20px;
+  background: #fef3c7;
+  border: 1px solid #fbbf24;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.permissionPrompt .anticon {
+  font-size: 48px;
+  color: #f59e0b;
+  margin-bottom: 16px;
+}
+
+/* Recording waveform animation */
+.recordingWave {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 16px 0;
+}
+
+.waveBar {
+  width: 4px;
+  background: #ff4d4f;
+  border-radius: 2px;
+  animation: wave 1.5s ease-in-out infinite;
+}
+
+.waveBar:nth-child(1) {
+  height: 20px;
+  animation-delay: 0s;
+}
+.waveBar:nth-child(2) {
+  height: 30px;
+  animation-delay: 0.1s;
+}
+.waveBar:nth-child(3) {
+  height: 25px;
+  animation-delay: 0.2s;
+}
+.waveBar:nth-child(4) {
+  height: 35px;
+  animation-delay: 0.3s;
+}
+.waveBar:nth-child(5) {
+  height: 20px;
+  animation-delay: 0.4s;
+}
+
+@keyframes wave {
+  0%,
+  100% {
+    transform: scaleY(0.5);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+/* Button hover effects */
+.recordingControls .ant-btn {
+  transition: all 0.3s ease;
+}
+
+.recordingControls .ant-btn:hover {
+  transform: translateY(-2px);
+}
+
+.recordingControls .ant-btn:active {
+  transform: translateY(0);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .recordingControls {
+    min-height: 100px;
+    padding: 0 16px;
+  }
+
+  .recordButton {
+    height: 50px !important;
+    padding: 0 24px !important;
+    font-size: 16px !important;
+  }
+
+  .recordingIndicator {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .playbackControls .ant-space {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .durationProgress {
+    max-width: 250px;
+  }
+}
+
+@media (max-width: 576px) {
+  .transcriptionHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .audioInfo {
+    margin: 8px 0;
+  }
+
+  .recordButton {
+    width: 100%;
+    max-width: 250px;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .recorderCard {
+    background: #1f2937;
+    border-color: #374151;
+  }
+
+  .transcriptionCard {
+    background: #065f46;
+    border-color: #047857;
+  }
+
+  .transcriptionText {
+    background: #1f2937;
+    border-color: #374151;
+  }
+
+  .processingState {
+    background: rgba(102, 126, 234, 0.1);
+    border-color: rgba(102, 126, 234, 0.3);
+  }
+}
+
+/* Accessibility improvements */
+.recordButton:focus,
+.stopButton:focus {
+  outline: 2px solid #667eea;
+  outline-offset: 2px;
+}
+
+/* Loading state for transcription */
+.transcriptionCard.loading {
+  opacity: 0.7;
+}
+
+.transcriptionCard.loading::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}

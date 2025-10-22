@@ -1,0 +1,364 @@
+/* Smart Reminders Component Styles */
+
+.smartReminders {
+  padding: 24px;
+  background: #f5f5f5;
+  min-height: 100vh;
+}
+
+.header {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.header .ant-typography-title {
+  color: #1890ff;
+  margin-bottom: 8px;
+}
+
+.header .ant-typography-paragraph {
+  font-size: 16px;
+  color: #666;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Switch labels */
+.switchLabel {
+  margin-left: 8px;
+}
+
+/* Analytics cards */
+.analyticsCard {
+  text-align: center;
+}
+
+.analyticsValue {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.analyticsValueDanger {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff4d4f;
+}
+
+.analyticsValueSuccess {
+  font-size: 24px;
+  font-weight: bold;
+  color: #52c41a;
+}
+
+/* Recommendations list */
+.recommendationsList {
+  margin: 0;
+  padding-left: 16px;
+}
+
+/* Reminder item styles */
+.reminderItem {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.reminderHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.reminderType {
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+.reminderMeta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.reminderChannels {
+  color: #666;
+  font-size: 13px;
+}
+
+.reminderPersonalization {
+  color: #666;
+  font-size: 13px;
+}
+
+/* Priority indicators */
+.priorityHigh {
+  background-color: #ff4d4f;
+}
+
+.priorityMedium {
+  background-color: #fa8c16;
+}
+
+.priorityLow {
+  background-color: #1890ff;
+}
+
+/* Cards */
+.preferencesCard {
+  height: 100%;
+}
+
+.analyticsCard {
+  height: 100%;
+}
+
+.remindersCard {
+  margin-top: 24px;
+}
+
+/* Form styles */
+.preferencesForm .ant-form-item-label {
+  font-weight: 500;
+}
+
+.timeInput {
+  width: 100%;
+}
+
+/* Progress indicators */
+.effectivenessProgress {
+  margin: 16px 0;
+}
+
+.responseRateProgress {
+  margin: 16px 0;
+}
+
+/* Modal styles */
+.analyticsModal .ant-modal-body {
+  padding: 24px;
+}
+
+.analyticsStatsRow {
+  margin-bottom: 24px;
+}
+
+.statCard {
+  background: #fafafa;
+  border: 1px solid #f0f0f0;
+  border-radius: 6px;
+  padding: 16px;
+  text-align: center;
+}
+
+.statValue {
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.statLabel {
+  color: #666;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Reminder type icons */
+.reminderIcon {
+  font-size: 20px;
+  margin-right: 8px;
+}
+
+.reminderIconDueDate {
+  color: #1890ff;
+}
+
+.reminderIconOverdue {
+  color: #ff4d4f;
+}
+
+.reminderIconEscalation {
+  color: #fa8c16;
+}
+
+.reminderIconNudge {
+  color: #52c41a;
+}
+
+.reminderIconFocus {
+  color: #722ed1;
+}
+
+.reminderIconBreak {
+  color: #13c2c2;
+}
+
+/* Action buttons */
+.actionButton {
+  margin-left: 8px;
+}
+
+.sendButton {
+  background: linear-gradient(135deg, #1890ff, #096dd9);
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(24, 144, 255, 0.2);
+}
+
+.sendButton:hover {
+  background: linear-gradient(135deg, #40a9ff, #1890ff);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(24, 144, 255, 0.3);
+}
+
+.testButton {
+  border-color: #d9d9d9;
+  color: #666;
+}
+
+.testButton:hover {
+  border-color: #40a9ff;
+  color: #1890ff;
+}
+
+/* Loading states */
+.loadingOverlay {
+  position: relative;
+}
+
+.loadingSpinner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .smartReminders {
+    padding: 16px;
+  }
+
+  .reminderMeta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .header .ant-typography-paragraph {
+    font-size: 14px;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .smartReminders {
+    background: #141414;
+  }
+
+  .reminderItem {
+    background: #1f1f1f;
+    color: #fff;
+  }
+
+  .statCard {
+    background: #262626;
+    border-color: #434343;
+  }
+}
+
+/* Animation effects */
+.reminderItem {
+  transition: all 0.3s ease;
+}
+
+.reminderItem:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.sendButton {
+  transition: all 0.3s ease;
+}
+
+/* Success states */
+.sentReminder {
+  opacity: 0.7;
+  background: linear-gradient(135deg, #f6ffed, #f0f9ff);
+  border-left: 4px solid #52c41a;
+}
+
+/* Priority badges */
+.priorityBadge {
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 2px 8px;
+  min-width: 20px;
+  text-align: center;
+}
+
+/* Channel indicators */
+.channelTag {
+  font-size: 11px;
+  border-radius: 4px;
+}
+
+/* Personalization score */
+.personalizationScore {
+  background: linear-gradient(90deg, #52c41a, #389e0d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+
+/* Tooltip styling */
+.tooltip {
+  max-width: 300px;
+}
+
+/* Empty state */
+.emptyState {
+  text-align: center;
+  padding: 48px 24px;
+  color: #666;
+}
+
+.emptyState .ant-empty-description {
+  color: #52c41a;
+  font-weight: 500;
+}
+
+/* Feature highlight */
+.featureHighlight {
+  background: linear-gradient(135deg, #e6f7ff, #f0f9ff);
+  border: 1px solid #91d5ff;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 16px 0;
+}
+
+.featureHighlight .ant-typography {
+  margin-bottom: 0;
+}
+
+/* AI badge */
+.aiBadge {
+  background: linear-gradient(135deg, #722ed1, #531dab);
+  color: white;
+  border: none;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 10px;
+  margin-left: 4px;
+}

@@ -1,0 +1,20 @@
+.stepDescription {
+  margin-top: 8px;
+}
+
+.buttonContainer {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.divider {
+  margin: 16px 0;
+}
+
+.alertContainer {
+  margin-bottom: 24px;
+}
+
+.infoAlert {
+  margin-top: 16px;
+}

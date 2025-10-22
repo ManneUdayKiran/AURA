@@ -1,0 +1,306 @@
+/* ImageUpload.module.css */
+
+.imageUpload {
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.uploadCard {
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.uploadHeader {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.uploadHeader h4 {
+  color: #1a202c !important;
+  margin-bottom: 8px !important;
+}
+
+.uploadArea {
+  margin-bottom: 24px;
+}
+
+.dragger {
+  border: 2px dashed #d1d5db !important;
+  border-radius: 12px !important;
+  background: #f8fafc !important;
+  transition: all 0.3s ease !important;
+}
+
+.dragger:hover {
+  border-color: #667eea !important;
+  background: #f1f5f9 !important;
+}
+
+.dragger.ant-upload-drag-hover {
+  border-color: #667eea !important;
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.05) 0%,
+    rgba(118, 75, 162, 0.05) 100%
+  ) !important;
+}
+
+.dragContent {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.uploadIcon {
+  font-size: 48px;
+  color: #667eea;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.dragContent h4 {
+  color: #374151 !important;
+  margin-bottom: 8px !important;
+}
+
+.uploadActions {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.processingCard {
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.05) 0%,
+    rgba(118, 75, 162, 0.05) 100%
+  );
+  border: 1px solid rgba(102, 126, 234, 0.2);
+  border-radius: 12px;
+  margin: 24px 0;
+}
+
+.processingHeader {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.processingHeader h4 {
+  color: #667eea !important;
+  margin-top: 16px !important;
+  margin-bottom: 8px !important;
+}
+
+.errorAlert {
+  margin: 24px 0;
+  border-radius: 8px;
+}
+
+.resultCard {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  margin-top: 24px;
+  background: #fafafa;
+}
+
+.imagePreview {
+  position: relative;
+  text-align: center;
+}
+
+.previewButton {
+  margin-top: 8px;
+  padding: 0;
+  height: auto;
+}
+
+.extractedContent {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.confidenceHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.confidenceHeader h5 {
+  color: #059669 !important;
+  margin: 0 !important;
+}
+
+.confidenceTag {
+  font-weight: 500;
+  border-radius: 20px;
+}
+
+.extractedText {
+  flex: 1;
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 16px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.textContent {
+  margin: 0 !important;
+  font-family: "Monaco", "Menlo", monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #374151;
+  white-space: pre-wrap;
+}
+
+.noText {
+  text-align: center;
+  padding: 20px;
+  color: #9ca3af;
+}
+
+.noText .anticon {
+  font-size: 24px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.processingHint {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: auto;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.processingCard,
+.resultCard {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Loading animation for processing */
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.processingCard .ant-spin-dot {
+  animation: pulse 1.5s infinite;
+}
+
+/* Hover effects */
+.uploadActions .ant-btn {
+  transition: all 0.3s ease;
+}
+
+.uploadActions .ant-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.25);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .dragContent {
+    padding: 30px 15px;
+  }
+
+  .uploadIcon {
+    font-size: 36px;
+  }
+
+  .uploadActions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .uploadActions .ant-space {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .uploadActions .ant-btn {
+    width: 100%;
+    max-width: 200px;
+  }
+
+  .confidenceHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 576px) {
+  .dragContent h4 {
+    font-size: 16px !important;
+  }
+
+  .extractedText {
+    max-height: 150px;
+  }
+}
+
+/* Custom scrollbar for extracted text */
+.extractedText::-webkit-scrollbar {
+  width: 6px;
+}
+
+.extractedText::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.extractedText::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.extractedText::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
+
+/* Success state styling */
+.resultCard .ant-card-body {
+  padding: 20px;
+}
+
+/* Progress bar customization */
+.processingCard .ant-progress-bg {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Upload button customizations */
+.uploadActions .ant-btn-lg {
+  height: 48px;
+  padding: 0 32px;
+  font-size: 16px;
+  border-radius: 24px;
+}
+
+.uploadActions .ant-btn[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

@@ -1,0 +1,121 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+.env
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Uploads and user data
+uploads/
+static/avatars/
+static/resumes/
+google_credentials/
+google_oauth_flows/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Test files (keeping main test files)
+test_*.py
+!tests/
+
+# Documentation drafts
+*_SUMMARY.md
+*_COMPLETE.md
+*_IMPLEMENTATION.md
+*_STATUS.md
+*_UPDATE.md
+*_FIX.md
+ADVANCED_NLP_SUMMARY.md
+AI_ASSISTANT_ENHANCEMENT.md
+BACKEND_INTEGRATION_STATUS.md
+CHAT_PERSISTENCE_COMPLETE.md
+COURSERA_COMPLETE.md
+COURSERA_IMPLEMENTATION.md
+DEVELOPMENT_ROADMAP.md
+FEATURES_COMPLETE.md
+GOOGLE_CALENDAR_FIX.md
+IMPLEMENTATION_COMPLETE.md
+INTELLIGENT_TASK_CREATION_SUMMARY.md
+LEARNING_HUB_COURSERA_UPDATE.md
+RESUME_RECOMMENDATIONS_IMPLEMENTATION.md
+VALIDATION_CHECKLIST.md
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+.pytest_cache/
+
+# FastAPI
+.pytest_cache/
+
+# React build
+frontend/build/
+frontend/dist/
+
+# Package managers
+package-lock.json
+yarn.lock
+Pipfile.lock
+
+# Configuration files with secrets
+credentials.json
+token.json

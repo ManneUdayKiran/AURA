@@ -1,0 +1,38 @@
+.calendar-suggestion {
+  border: 1px solid #e6f7ff !important;
+  background: #f6ffed !important;
+  margin-top: 8px;
+}
+
+.calendar-suggestion-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.calendar-suggestion-details {
+  font-size: 12px;
+  color: #666;
+}
+
+.calendar-suggestion-confidence {
+  margin-top: 4px;
+}
+
+.calendar-suggestion-tips {
+  margin-top: 8px;
+  font-size: 11px;
+  color: #999;
+}
+
+.calendar-suggestion-full-width {
+  width: 100%;
+}
+
+.confidence-icon {
+  margin-right: 4px;
+}
+
+.confidence-text {
+  font-size: 11px;
+}

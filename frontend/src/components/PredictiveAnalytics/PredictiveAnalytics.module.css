@@ -1,0 +1,554 @@
+/* Predictive Analytics Dashboard Styles */
+
+.predictiveAnalytics {
+  padding: 24px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 32px;
+  padding: 24px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.title h1 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #001529;
+}
+
+.titleIcon {
+  font-size: 32px;
+  color: #1890ff;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.title p {
+  margin: 0;
+  color: #666;
+  font-size: 16px;
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  gap: 16px;
+}
+
+.loadingText {
+  font-size: 16px;
+  color: #666;
+}
+
+.alertsSection {
+  margin-bottom: 24px;
+}
+
+.alert {
+  margin-bottom: 8px;
+  border-radius: 8px;
+}
+
+.tabs {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.tabs .ant-tabs-tab {
+  padding: 12px 24px;
+  font-weight: 600;
+}
+
+.tabs .ant-tabs-content-holder {
+  padding-top: 24px;
+}
+
+/* Health Score Card */
+.healthScoreCard {
+  height: 200px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.healthScore {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  position: relative;
+}
+
+.scoreCircle {
+  position: relative;
+  z-index: 2;
+}
+
+.scoreText {
+  text-align: center;
+  color: white;
+}
+
+.scoreNumber {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.scoreLabel {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.healthIcon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 24px;
+  opacity: 0.3;
+}
+
+/* Burnout Card */
+.burnoutCard {
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  border: none;
+}
+
+.burnoutCard .ant-statistic-title {
+  color: white;
+}
+
+.burnoutCard .ant-statistic-content {
+  color: white;
+}
+
+.riskLevel {
+  margin-top: 12px;
+}
+
+/* Trend Card */
+.trendCard {
+  border-radius: 12px;
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+  border: none;
+}
+
+.trendCard .ant-statistic-title {
+  color: white;
+}
+
+.trendCard .ant-statistic-content {
+  color: white;
+}
+
+/* Card Headers */
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+}
+
+/* Insights and Recommendations Cards */
+.insightsCard,
+.recommendationsCard {
+  border-radius: 12px;
+  border: 1px solid #e8e8e8;
+}
+
+.insightsCard .ant-card-head,
+.recommendationsCard .ant-card-head {
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  border-radius: 12px 12px 0 0;
+}
+
+/* Forecast Cards */
+.forecastCard {
+  border-radius: 12px;
+  background: linear-gradient(135deg, #e3ffe7 0%, #d9e7ff 100%);
+  border: none;
+  text-align: center;
+}
+
+.forecastMeta {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #666;
+}
+
+.forecastMeta div {
+  margin: 4px 0;
+}
+
+/* Burnout Analysis */
+.burnoutAnalysis {
+  padding: 16px 0;
+}
+
+.riskScore {
+  margin-bottom: 24px;
+}
+
+.riskInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.riskTag {
+  font-weight: bold;
+  font-size: 14px;
+  padding: 4px 12px;
+}
+
+.trendInfo {
+  font-size: 14px;
+  color: #666;
+}
+
+.contributingFactors h4 {
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.factor {
+  margin-bottom: 12px;
+}
+
+.factorName {
+  font-weight: 500;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+/* Anomalies Timeline */
+.anomaliesTimeline {
+  margin-top: 24px;
+}
+
+.anomalyItem {
+  margin-left: 16px;
+}
+
+.anomalyHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.anomalyDate {
+  font-weight: 600;
+  color: #333;
+}
+
+.anomalyDescription {
+  color: #666;
+  margin-bottom: 4px;
+  line-height: 1.5;
+}
+
+.anomalyScore {
+  font-size: 12px;
+  color: #999;
+}
+
+/* Trend Analysis */
+.trendMetrics {
+  margin-bottom: 24px;
+  padding: 16px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border-left: 4px solid #1890ff;
+}
+
+.keyInsights h4 {
+  margin-bottom: 16px;
+  color: #333;
+}
+
+/* Additional Styles for Simplified Version */
+.overview {
+  padding: 16px 0;
+}
+
+.statsRow {
+  margin-bottom: 24px;
+}
+
+.statCard {
+  border-radius: 8px;
+  border: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+}
+
+.statCard:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.progressBar {
+  margin-top: 8px;
+}
+
+.chartsRow {
+  margin-top: 24px;
+}
+
+.chartCard {
+  border-radius: 8px;
+  border: 1px solid #f0f0f0;
+}
+
+.insights {
+  width: 100%;
+}
+
+.insight {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.insightIcon {
+  color: #1890ff;
+  font-size: 16px;
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.forecast {
+  padding: 16px 0;
+}
+
+.alert {
+  margin-bottom: 24px;
+}
+
+.burnout {
+  padding: 16px 0;
+}
+
+.burnoutScore {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.burnoutTitle {
+  margin: 0 !important;
+}
+
+.factorsCard {
+  border-radius: 8px;
+  border: 1px solid #f0f0f0;
+}
+
+.factors {
+  width: 100%;
+}
+
+.factor {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.factor:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .header {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .title h1 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .predictiveAnalytics {
+    padding: 16px;
+  }
+
+  .header {
+    padding: 16px;
+  }
+
+  .title h1 {
+    font-size: 20px;
+  }
+
+  .titleIcon {
+    font-size: 24px;
+  }
+
+  .tabs {
+    padding: 16px;
+  }
+
+  .cardHeader {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .healthScoreCard {
+    height: 160px;
+  }
+
+  .anomalyHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 576px) {
+  .predictiveAnalytics {
+    padding: 12px;
+  }
+
+  .header {
+    padding: 12px;
+  }
+
+  .tabs {
+    padding: 12px;
+  }
+
+  .title h1 {
+    font-size: 18px;
+  }
+
+  .healthScoreCard {
+    height: 140px;
+  }
+
+  .scoreNumber {
+    font-size: 20px;
+  }
+
+  .scoreLabel {
+    font-size: 12px;
+  }
+}
+
+/* Animation Effects */
+.healthScoreCard,
+.burnoutCard,
+.trendCard {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.healthScoreCard:hover,
+.burnoutCard:hover,
+.trendCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.forecastCard {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.forecastCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Progress Bar Customization */
+.ant-progress-circle .ant-progress-text {
+  fill: white !important;
+}
+
+.ant-progress-circle-trail {
+  stroke: rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Timeline Customization */
+.anomaliesTimeline .ant-timeline-item-tail {
+  border-left: 2px solid #f0f0f0;
+}
+
+.anomaliesTimeline .ant-timeline-item-head {
+  border: 2px solid #fff;
+}
+
+/* List Customization */
+.insightsCard .ant-list-item,
+.recommendationsCard .ant-list-item {
+  border-bottom: 1px solid #f0f0f0;
+  padding: 12px 0;
+}
+
+.insightsCard .ant-list-item:last-child,
+.recommendationsCard .ant-list-item:last-child {
+  border-bottom: none;
+}
+
+/* Empty State */
+.ant-empty {
+  margin: 40px 0;
+}
+
+.ant-empty-description {
+  color: #999;
+  font-style: italic;
+}
+
+/* Tag Customization */
+.riskTag.ant-tag {
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}

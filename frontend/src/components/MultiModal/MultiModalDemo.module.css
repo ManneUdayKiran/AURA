@@ -1,0 +1,326 @@
+/* MultiModalDemo.module.css */
+
+.demoModal {
+  .ant-modal-content {
+    border-radius: 20px;
+    overflow: hidden;
+  }
+
+  .ant-modal-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    padding: 24px;
+  }
+
+  .ant-modal-title {
+    color: white !important;
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  .ant-modal-close {
+    color: white;
+    top: 16px;
+    right: 16px;
+  }
+
+  .ant-modal-close:hover {
+    color: rgba(255, 255, 255, 0.8);
+  }
+}
+
+.demoContent {
+  padding: 0;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.stepsSection {
+  padding: 24px;
+  background: linear-gradient(135deg, #f8faff 0%, #f0f4ff 100%);
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.mainSteps {
+  margin-bottom: 24px;
+}
+
+.mainSteps .ant-steps-item-title {
+  font-weight: 600;
+}
+
+.mainSteps .ant-steps-item-description {
+  font-size: 13px;
+}
+
+.stepNavigation {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.stepDetails {
+  margin: 24px;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.examples {
+  margin-top: 20px;
+  padding: 16px;
+  background: #f9fafb;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.exampleTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.exampleTag {
+  background: rgba(102, 126, 234, 0.1);
+  border: 1px solid rgba(102, 126, 234, 0.2);
+  color: #667eea;
+  border-radius: 12px;
+  padding: 4px 12px;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.exampleTag:hover {
+  background: rgba(102, 126, 234, 0.15);
+  transform: translateY(-1px);
+}
+
+.workflowSection {
+  padding: 24px;
+  background: white;
+}
+
+.exampleCard {
+  height: 100%;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.exampleCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.scenarioAlert {
+  margin: 12px 0 8px 0;
+  border-radius: 8px;
+}
+
+.resultAlert {
+  margin: 8px 0;
+  border-radius: 8px;
+}
+
+.tipsSection {
+  padding: 24px;
+  background: linear-gradient(135deg, #f6ffed 0%, #f0fff4 100%);
+}
+
+.tipsSection .ant-timeline-item-content {
+  margin-left: 12px;
+}
+
+.actionButtons {
+  padding: 24px;
+  background: white;
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+.liveExamples {
+  padding: 0 24px 24px 24px;
+  background: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .demoModal {
+    .ant-modal-body {
+      padding: 0;
+    }
+  }
+
+  .stepsSection {
+    padding: 16px;
+  }
+
+  .mainSteps {
+    .ant-steps-item-title {
+      font-size: 14px;
+    }
+
+    .ant-steps-item-description {
+      font-size: 12px;
+    }
+  }
+
+  .stepDetails {
+    margin: 16px;
+  }
+
+  .workflowSection {
+    padding: 16px;
+  }
+
+  .tipsSection {
+    padding: 16px;
+  }
+
+  .actionButtons {
+    padding: 16px;
+  }
+
+  .stepNavigation {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .stepNavigation .ant-btn {
+    width: 120px;
+  }
+
+  .actionButtons .ant-space {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .actionButtons .ant-btn {
+    width: 200px;
+  }
+}
+
+@media (max-width: 576px) {
+  .mainSteps {
+    direction: vertical;
+  }
+
+  .exampleTags {
+    flex-direction: column;
+  }
+
+  .exampleTag {
+    text-align: center;
+  }
+}
+
+/* Animation Enhancements */
+.stepDetails {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.exampleCard {
+  animation: fadeInUp 0.4s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Step Icons */
+.mainSteps .ant-steps-item-icon {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+}
+
+.mainSteps .ant-steps-item-process .ant-steps-item-icon {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.mainSteps .ant-steps-item-finish .ant-steps-item-icon {
+  background: linear-gradient(135deg, #52c41a 0%, #389e0d 100%);
+}
+
+/* Custom Scrollbar */
+.demoContent::-webkit-scrollbar {
+  width: 6px;
+}
+
+.demoContent::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.demoContent::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 3px;
+}
+
+.demoContent::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #5a6fd8 0%, #6b4190 100%);
+}
+
+/* Timeline Customization */
+.tipsSection .ant-timeline-item-tail {
+  border-left: 2px solid #52c41a;
+}
+
+.tipsSection .ant-timeline-item-head {
+  background: #52c41a;
+  border-color: #52c41a;
+}
+
+/* Alert Customization */
+.scenarioAlert.ant-alert-info {
+  background: #e6f7ff;
+  border: 1px solid #91d5ff;
+}
+
+.resultAlert.ant-alert-success {
+  background: #f6ffed;
+  border: 1px solid #b7eb8f;
+}
+
+/* Button Styles */
+.actionButtons .ant-btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  border-radius: 12px;
+  height: 40px;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.25);
+}
+
+.actionButtons .ant-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.35);
+}
+
+.actionButtons .ant-btn-default {
+  border-radius: 12px;
+  height: 40px;
+  border: 1px solid #d9d9d9;
+}
+
+.actionButtons .ant-btn-default:hover {
+  border-color: #667eea;
+  color: #667eea;
+}

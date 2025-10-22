@@ -1,0 +1,335 @@
+/* UserOnboarding Component Styles */
+
+.onboarding-modal .ant-modal-content {
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.onboarding-container {
+  padding: 32px;
+}
+
+.onboarding-steps {
+  margin-bottom: 32px;
+}
+
+.onboarding-steps .ant-steps-item-title {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.onboarding-steps .ant-steps-item-icon {
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.onboarding-steps .ant-steps-item-process .ant-steps-item-icon {
+  background: linear-gradient(135deg, #1890ff, #40a9ff);
+  border-color: #1890ff;
+  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.3);
+}
+
+.onboarding-steps .ant-steps-item-finish .ant-steps-item-icon {
+  background: linear-gradient(135deg, #52c41a, #73d13d);
+  border-color: #52c41a;
+}
+
+.step-content {
+  min-height: 400px;
+  padding: 24px 0;
+}
+
+/* Welcome Step Styles */
+.onboarding-welcome {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.welcome-content .welcome-avatar {
+  margin-bottom: 24px;
+  background: linear-gradient(135deg, #1890ff, #40a9ff);
+  box-shadow: 0 8px 24px rgba(24, 144, 255, 0.2);
+}
+
+.welcome-content h2 {
+  background: linear-gradient(135deg, #1890ff, #722ed1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 16px;
+}
+
+.welcome-content .ant-typography {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+/* Form Styles */
+.onboarding-form {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.onboarding-form .ant-form-item {
+  margin-bottom: 24px;
+}
+
+.onboarding-form .ant-input,
+.onboarding-form .ant-select-selector,
+.onboarding-form .ant-picker {
+  border-radius: 12px;
+  border: 2px solid #f0f0f0;
+  transition: all 0.3s ease;
+}
+
+.onboarding-form .ant-input:hover,
+.onboarding-form .ant-select-selector:hover,
+.onboarding-form .ant-picker:hover {
+  border-color: #40a9ff;
+  box-shadow: 0 4px 12px rgba(64, 169, 255, 0.15);
+}
+
+.onboarding-form .ant-input:focus,
+.onboarding-form .ant-select-focused .ant-select-selector,
+.onboarding-form .ant-picker-focused {
+  border-color: #1890ff;
+  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.2);
+}
+
+.onboarding-form .ant-form-item-label > label {
+  font-weight: 600;
+  color: #262626;
+  font-size: 14px;
+}
+
+/* Avatar Step Styles */
+.avatar-step {
+  text-align: center;
+  padding: 20px;
+}
+
+.avatar-selection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  margin: 32px 0;
+}
+
+.current-avatar .profile-avatar {
+  border: 4px solid #f0f0f0;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.current-avatar .profile-avatar:hover {
+  border-color: #1890ff;
+  transform: scale(1.05);
+}
+
+.avatar-selection .ant-btn {
+  border-radius: 12px;
+  height: 48px;
+  padding: 0 24px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.avatar-selection .ant-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(24, 144, 255, 0.3);
+}
+
+/* Interests Grid */
+.interests-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  max-height: 200px;
+  overflow-y: auto;
+  padding: 8px;
+}
+
+.interest-tag {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  border: 2px solid #f0f0f0;
+  background: #fafafa;
+  color: #666;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.interest-tag:hover {
+  border-color: #1890ff;
+  color: #1890ff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.15);
+}
+
+.interest-tag.selected {
+  background: linear-gradient(135deg, #1890ff, #40a9ff);
+  border-color: #1890ff;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.3);
+}
+
+.interest-tag.selected:hover {
+  background: linear-gradient(135deg, #0f7ae5, #1890ff);
+}
+
+/* Progress Bar Customization */
+.ant-progress-line {
+  margin: 24px 0;
+}
+
+.ant-progress-bg {
+  border-radius: 10px;
+  background: #f0f0f0;
+}
+
+.ant-progress-inner .ant-progress-bg {
+  border-radius: 10px;
+  transition: all 0.5s ease;
+}
+
+/* Actions Section */
+.onboarding-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+}
+
+.onboarding-actions .ant-btn {
+  border-radius: 12px;
+  height: 44px;
+  padding: 0 24px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.onboarding-actions .ant-btn-primary {
+  background: linear-gradient(135deg, #1890ff, #40a9ff);
+  border: none;
+  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.3);
+}
+
+.onboarding-actions .ant-btn-primary:hover {
+  background: linear-gradient(135deg, #0f7ae5, #1890ff);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(24, 144, 255, 0.4);
+}
+
+.onboarding-actions .ant-btn:not(.ant-btn-primary):not(.ant-btn-text) {
+  border: 2px solid #f0f0f0;
+}
+
+.onboarding-actions .ant-btn:not(.ant-btn-primary):not(.ant-btn-text):hover {
+  border-color: #1890ff;
+  color: #1890ff;
+  transform: translateY(-2px);
+}
+
+.onboarding-actions .ant-btn-text {
+  color: #666;
+}
+
+.onboarding-actions .ant-btn-text:hover {
+  color: #1890ff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .onboarding-container {
+    padding: 20px;
+  }
+
+  .step-content {
+    min-height: 350px;
+  }
+
+  .onboarding-form {
+    max-width: 100%;
+  }
+
+  .interests-grid {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 8px;
+  }
+
+  .interest-tag {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .onboarding-actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .onboarding-actions .ant-space {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Animation Classes */
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+.slide-up {
+  animation: slideUp 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom scrollbar for interests */
+.interests-grid::-webkit-scrollbar {
+  width: 6px;
+}
+
+.interests-grid::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.interests-grid::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.interests-grid::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}

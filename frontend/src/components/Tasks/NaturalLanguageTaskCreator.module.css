@@ -1,0 +1,198 @@
+/* Natural Language Task Creator Styles */
+
+.container {
+  margin-bottom: 24px;
+}
+
+.mainCard {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.cardTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #1890ff;
+}
+
+.titleIcon {
+  font-size: 18px;
+}
+
+.inputSection {
+  margin-bottom: 20px;
+}
+
+.textArea {
+  border-radius: 6px;
+  border: 2px solid #d9d9d9;
+  transition: border-color 0.3s ease;
+}
+
+.textArea:focus,
+.textArea:hover {
+  border-color: #1890ff;
+}
+
+.buttonRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+  gap: 8px;
+}
+
+.examplesSection {
+  padding: 16px 0;
+  border-top: 1px solid #f0f0f0;
+  margin-top: 16px;
+}
+
+.examplesSection h4 {
+  margin-bottom: 12px;
+  color: #666;
+  font-size: 14px;
+}
+
+.examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.exampleTag {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: #f5f5f5;
+  border: 1px solid #d9d9d9;
+}
+
+.exampleTag:hover {
+  background: #e6f7ff;
+  border-color: #1890ff;
+  color: #1890ff;
+  transform: translateY(-1px);
+}
+
+.previewSection {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 2px solid #f0f0f0;
+}
+
+.previewCard {
+  background: #fafafa;
+  border: 1px solid #e6f7ff;
+}
+
+.previewTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.taskPreview {
+  margin-bottom: 16px;
+}
+
+.taskField {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  gap: 8px;
+}
+
+.taskField strong {
+  min-width: 120px;
+  color: #333;
+}
+
+.priorityTag {
+  margin-left: 4px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-left: 4px;
+}
+
+.previewActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e6f7ff;
+}
+
+.createButton {
+  background: #52c41a;
+  border-color: #52c41a;
+}
+
+.createButton:hover {
+  background: #73d13d;
+  border-color: #73d13d;
+}
+
+/* Loading state */
+.textArea:disabled {
+  background: #f5f5f5;
+  cursor: not-allowed;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .taskField {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .taskField strong {
+    min-width: unset;
+    margin-bottom: 4px;
+  }
+
+  .previewActions {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .examples {
+    flex-direction: column;
+  }
+
+  .exampleTag {
+    text-align: center;
+  }
+}
+
+/* Animation for preview section */
+.previewSection {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Focus states for accessibility */
+.exampleTag:focus {
+  outline: 2px solid #1890ff;
+  outline-offset: 2px;
+}
+
+.createButton:focus {
+  box-shadow: 0 0 0 2px rgba(82, 196, 26, 0.2);
+}

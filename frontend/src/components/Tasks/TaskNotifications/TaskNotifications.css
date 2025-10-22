@@ -1,0 +1,63 @@
+.task-notifications {
+  margin-bottom: 24px;
+}
+
+.task-notifications .mb-4 {
+  margin-bottom: 16px;
+}
+
+.task-notifications .ant-statistic {
+  text-align: center;
+}
+
+.task-notifications .ant-statistic-title {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.task-notifications .ant-statistic-content {
+  font-size: 16px;
+}
+
+.task-notifications .notification-info {
+  background: #f5f5f5;
+  padding: 16px;
+  border-radius: 8px;
+  margin-top: 16px;
+}
+
+.task-notifications .notification-info .ant-typography h5 {
+  margin-bottom: 8px;
+  color: #1890ff;
+}
+
+.task-notifications .ant-alert {
+  margin-bottom: 16px;
+}
+
+.task-notifications .ant-btn {
+  height: auto;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.task-notifications .ant-btn .anticon {
+  font-size: 18px;
+}
+
+.task-notifications .ant-card-small .ant-card-body {
+  padding: 12px;
+}
+
+@media (max-width: 768px) {
+  .task-notifications .ant-btn {
+    margin-bottom: 8px;
+  }
+
+  .task-notifications .ant-statistic-content {
+    font-size: 14px;
+  }
+}

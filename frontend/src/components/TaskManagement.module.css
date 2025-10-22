@@ -1,0 +1,57 @@
+.container {
+  padding: 24px;
+}
+
+.multiModalCard {
+  margin-bottom: 24px;
+}
+
+.multiModalTitle {
+  margin-bottom: 16px;
+}
+
+.headerContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.headerTitle {
+  margin: 0;
+}
+
+.filtersContainer {
+  margin-bottom: 16px;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.taskItem {
+  margin-bottom: 8px;
+}
+
+.taskMeta {
+  margin-top: 8px;
+}
+
+.taskTime {
+  margin-top: 4px;
+}
+
+.taskActions {
+  margin-top: 4px;
+}
+
+.aiSuggestionsHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.suggestionMeta {
+  margin-top: 8px;
+}
+
+.suggestionReasoning {
+  margin-top: 8px;
+}

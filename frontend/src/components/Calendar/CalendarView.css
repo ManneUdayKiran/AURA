@@ -1,0 +1,171 @@
+.calendar-view {
+  padding: 16px;
+}
+
+.calendar-cell {
+  min-height: 60px;
+  padding: 2px;
+}
+
+.event-text {
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+.event-modal-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.calendar-title {
+  margin: 0;
+}
+
+.calendar-stats {
+  margin-top: 16px;
+}
+
+.stat-card {
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.stat-number.total {
+  color: #1890ff;
+}
+
+.stat-number.birthdays {
+  color: #ff4d4f;
+}
+
+.stat-number.meetings {
+  color: #52c41a;
+}
+
+.stat-number.reminders {
+  color: #faad14;
+}
+
+.event-badge {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 11px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.ant-picker-calendar-date-content {
+  height: auto !important;
+  min-height: 60px;
+}
+
+.ant-picker-cell-inner {
+  padding: 4px !important;
+}
+
+.ant-badge-status-text {
+  font-size: 10px !important;
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Calendar responsive styles */
+@media (max-width: 768px) {
+  .calendar-view {
+    padding: 8px;
+  }
+
+  .calendar-header {
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+  }
+
+  .stat-number {
+    font-size: 20px;
+  }
+}
+
+/* Event type colors */
+.event-birthday {
+  color: #ff4d4f;
+}
+
+.event-meeting {
+  color: #1890ff;
+}
+
+.event-appointment {
+  color: #52c41a;
+}
+
+.event-reminder {
+  color: #faad14;
+}
+
+.event-general {
+  color: #722ed1;
+}
+
+/* Calendar navigation */
+.ant-picker-calendar-header {
+  padding: 8px 12px;
+}
+
+.ant-picker-calendar-mode-switch {
+  margin-left: auto;
+}
+
+/* Today highlight */
+.ant-picker-cell-today .ant-picker-calendar-date {
+  border: 2px solid #1890ff;
+}
+
+/* Selected date */
+.ant-picker-cell-selected .ant-picker-calendar-date {
+  background: #e6f7ff;
+}
+
+/* Weekend styling */
+.ant-picker-cell-week-panel-cell:first-child .ant-picker-calendar-date,
+.ant-picker-cell-week-panel-cell:last-child .ant-picker-calendar-date {
+  color: #ff4d4f;
+}
+
+/* Event priority indicators */
+.priority-high::before {
+  content: "🔴";
+  margin-right: 4px;
+}
+
+.priority-medium::before {
+  content: "🟡";
+  margin-right: 4px;
+}
+
+.priority-low::before {
+  content: "🟢";
+  margin-right: 4px;
+}
+
+.event-detail-card {
+  margin-bottom: 8px;
+}
+
+.full-width-picker {
+  width: 100%;
+}

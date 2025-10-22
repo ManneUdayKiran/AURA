@@ -1,0 +1,415 @@
+/* TaskOrchestrator.module.css */
+
+.taskOrchestrator {
+  padding: 24px;
+  background: #f5f5f5;
+  min-height: 100vh;
+}
+
+.header {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.header h2 {
+  color: #1890ff;
+  margin-bottom: 8px;
+}
+
+.controlPanel {
+  margin-bottom: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.successAlert {
+  margin-bottom: 16px;
+  border-radius: 6px;
+}
+
+.insightsCard {
+  margin-bottom: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.scheduleTimeline {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  min-height: 400px;
+}
+
+.scheduleBlock {
+  border-left: 4px solid #1890ff;
+  margin: 8px 0;
+  transition: all 0.2s ease;
+}
+
+.scheduleBlock:hover {
+  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.15);
+  transform: translateX(4px);
+}
+
+.breakBlock {
+  border-left: 4px solid #fa8c16;
+  background: #fff7e6;
+  margin: 8px 0;
+}
+
+.taskTitle {
+  color: #262626;
+  font-size: 14px;
+  max-width: 200px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.energyDistribution {
+  margin-bottom: 12px;
+}
+
+.energyDistribution .ant-typography {
+  margin-bottom: 4px;
+  font-weight: 500;
+  color: #595959;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 60px 20px;
+  color: #8c8c8c;
+}
+
+.emptyIcon {
+  font-size: 48px;
+  color: #d9d9d9;
+  margin-bottom: 16px;
+  display: block;
+}
+
+/* Timeline Icons */
+.workIcon {
+  color: #1890ff;
+  background: #e6f7ff;
+  border-radius: 50%;
+  padding: 4px;
+  font-size: 16px;
+}
+
+.deepWorkIcon {
+  color: #722ed1;
+  background: #f9f0ff;
+  border-radius: 50%;
+  padding: 4px;
+  font-size: 16px;
+}
+
+.adminIcon {
+  color: #fa8c16;
+  background: #fff7e6;
+  border-radius: 50%;
+  padding: 4px;
+  font-size: 16px;
+}
+
+.breakIcon {
+  color: #ff4d4f;
+  background: #fff1f0;
+  border-radius: 50%;
+  padding: 4px;
+  font-size: 16px;
+}
+
+.batchIcon {
+  color: #52c41a;
+  background: #f6ffed;
+  border-radius: 50%;
+  padding: 8px;
+  font-size: 18px;
+}
+
+.insightIcon {
+  color: #fa8c16;
+  background: #fff7e6;
+  border-radius: 50%;
+  padding: 6px;
+  font-size: 16px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .taskOrchestrator {
+    padding: 16px;
+  }
+
+  .scheduleTimeline {
+    padding: 12px;
+  }
+
+  .taskTitle {
+    max-width: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .controlPanel .ant-row {
+    flex-direction: column;
+  }
+
+  .controlPanel .ant-col {
+    width: 100% !important;
+    margin-bottom: 8px;
+  }
+
+  .taskTitle {
+    max-width: 120px;
+  }
+}
+
+/* Enhanced Card Styling */
+.ant-card {
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s ease;
+}
+
+.ant-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Timeline Customizations */
+.ant-timeline-item-head {
+  background: transparent;
+  border: none;
+}
+
+.ant-timeline-item-content {
+  margin-left: 16px;
+}
+
+.ant-timeline-item-tail {
+  border-left: 2px solid #f0f0f0;
+}
+
+/* Progress Bar Customizations */
+.ant-progress-text {
+  font-size: 12px !important;
+  color: #595959 !important;
+}
+
+.ant-progress-bg {
+  border-radius: 4px;
+}
+
+/* Badge Customizations */
+.ant-badge-count {
+  font-size: 12px;
+  min-width: 18px;
+  height: 18px;
+  line-height: 18px;
+}
+
+/* Tab Customizations */
+.ant-tabs-tab {
+  font-weight: 500;
+}
+
+.ant-tabs-tab-active {
+  color: #1890ff !important;
+}
+
+/* List Item Enhancements */
+.ant-list-item {
+  border-bottom: 1px solid #f5f5f5;
+  padding: 16px 0;
+}
+
+.ant-list-item:last-child {
+  border-bottom: none;
+}
+
+.ant-list-item-meta-title {
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+/* Modal Customizations */
+.ant-modal-content {
+  border-radius: 8px;
+}
+
+.ant-modal-header {
+  border-radius: 8px 8px 0 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* Statistic Customizations */
+.ant-statistic-title {
+  font-size: 14px;
+  color: #8c8c8c;
+  margin-bottom: 4px;
+}
+
+.ant-statistic-content {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Loading Spinner */
+.ant-spin-container {
+  transition: opacity 0.3s;
+}
+
+.ant-spin-blur {
+  opacity: 0.5;
+}
+
+/* Alert Customizations */
+.ant-alert {
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.ant-alert-success {
+  background: #f6ffed;
+  border: 1px solid #b7eb8f;
+}
+
+.ant-alert-info {
+  background: #e6f7ff;
+  border: 1px solid #91d5ff;
+}
+
+/* Tag Enhancements */
+.ant-tag {
+  border-radius: 4px;
+  border: 1px solid #d9d9d9;
+  margin: 2px 4px 2px 0;
+}
+
+/* Collapse Panel Styling */
+.ant-collapse-header {
+  font-weight: 500;
+  color: #262626;
+}
+
+.ant-collapse-content-box {
+  padding: 16px 16px 0;
+}
+
+/* Animation Classes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.scheduleBlock,
+.breakBlock {
+  animation: fadeInUp 0.3s ease-out;
+}
+
+/* Hover Effects */
+.ant-list-item:hover {
+  background: #fafafa;
+  border-radius: 6px;
+  padding: 16px 12px;
+  margin: 0 -12px;
+  transition: all 0.2s ease;
+}
+
+/* Color Variables for Energy Levels */
+.energy-high {
+  color: #52c41a;
+  background: #f6ffed;
+}
+
+.energy-medium {
+  color: #fa8c16;
+  background: #fff7e6;
+}
+
+.energy-low {
+  color: #1890ff;
+  background: #e6f7ff;
+}
+
+/* Complexity Badges */
+.complexity-simple {
+  background: #f6ffed;
+  color: #52c41a;
+  border: 1px solid #b7eb8f;
+}
+
+.complexity-moderate {
+  background: #e6f7ff;
+  color: #1890ff;
+  border: 1px solid #91d5ff;
+}
+
+.complexity-complex {
+  background: #fff7e6;
+  color: #fa8c16;
+  border: 1px solid #ffd591;
+}
+
+.complexity-project {
+  background: #fff1f0;
+  color: #ff4d4f;
+  border: 1px solid #ffa39e;
+}
+
+/* Gradient Backgrounds for Cards */
+.insightsCard .ant-card-head {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 8px 8px 0 0;
+}
+
+.insightsCard .ant-card-head-title {
+  color: white;
+  font-weight: 600;
+}
+
+/* Success States */
+.optimization-applied {
+  border-left: 4px solid #52c41a;
+  background: #f6ffed;
+}
+
+/* Focus Indicators */
+.high-priority-task {
+  border-left: 4px solid #ff4d4f;
+}
+
+.medium-priority-task {
+  border-left: 4px solid #fa8c16;
+}
+
+.low-priority-task {
+  border-left: 4px solid #1890ff;
+}
+
+/* Dependency Strength Indicators */
+.dependency-strong {
+  border-left: 4px solid #ff4d4f;
+}
+
+.dependency-medium {
+  border-left: 4px solid #fa8c16;
+}
+
+.dependency-weak {
+  border-left: 4px solid #52c41a;
+}

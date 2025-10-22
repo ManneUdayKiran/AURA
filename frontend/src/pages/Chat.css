@@ -1,0 +1,86 @@
+/* Chat Component Styles */
+
+.chat-container {
+  height: 100vh;
+  padding: 20px;
+}
+
+.chat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-messages {
+  flex: 1;
+  overflow: auto;
+  max-height: 60vh;
+}
+
+.message-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.message-timestamp-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.message-timestamp {
+  font-size: 12px;
+  color: #999;
+}
+
+.message-content {
+  margin-top: 8px;
+  padding: 12px;
+  border-radius: 8px;
+  word-wrap: break-word;
+}
+
+.message-content-user {
+  background-color: #e6f7ff;
+}
+
+.message-content-assistant {
+  background-color: #f6ffed;
+}
+
+.delete-button {
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+
+.delete-button:hover {
+  opacity: 1;
+}
+
+.typing-indicator {
+  margin-top: 8px;
+  padding: 12px;
+  background-color: #f6ffed;
+  border-radius: 8px;
+}
+
+.chat-input-area {
+  margin-top: 16px;
+}
+
+.voice-recording {
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}

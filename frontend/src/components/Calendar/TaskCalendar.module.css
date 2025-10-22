@@ -1,0 +1,274 @@
+/* Task Calendar Component Styles */
+
+.calendarContainer {
+  padding: 0;
+  background: #fafafa;
+  min-height: 100vh;
+}
+
+.calendarHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.headerIcon {
+  margin-right: 8px;
+  color: #1890ff;
+  font-size: 16px;
+}
+
+.taskCalendar {
+  background: white;
+  border-radius: 8px;
+}
+
+.taskCalendar .ant-picker-calendar-header {
+  border-bottom: 1px solid #f0f0f0;
+  padding: 16px;
+}
+
+.taskCalendar .ant-picker-calendar-date-today {
+  border: 2px solid #1890ff;
+}
+
+.calendarCell {
+  min-height: 80px;
+  padding: 4px;
+  overflow: hidden;
+}
+
+.eventText {
+  font-size: 11px;
+  line-height: 1.2;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.scheduleItem {
+  margin-bottom: 8px;
+}
+
+.scheduleTime {
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+}
+
+.scheduleTitle {
+  font-size: 13px;
+  color: #333;
+  margin: 2px 0;
+  font-weight: 500;
+}
+
+.scheduleMeta {
+  display: flex;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.upcomingItem {
+  padding: 8px 0 !important;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.upcomingItem:last-child {
+  border-bottom: none;
+}
+
+.eventTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+}
+
+/* Calendar cell hover effects */
+.taskCalendar .ant-picker-calendar-date:hover {
+  background: #e6f7ff;
+  border-radius: 4px;
+}
+
+/* Badge customization */
+.calendarCell .ant-badge {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.calendarCell .ant-badge-status-text {
+  font-size: 10px;
+  color: #666;
+  line-height: 1.2;
+}
+
+/* Sidebar cards */
+.calendarContainer .ant-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border-radius: 8px;
+  border: 1px solid #f0f0f0;
+}
+
+.calendarContainer .ant-card-head-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Timeline customization */
+.calendarContainer .ant-timeline-item-content {
+  margin-left: 20px;
+  padding-left: 8px;
+}
+
+.calendarContainer .ant-timeline-item-tail {
+  border-left-color: #d9d9d9;
+}
+
+/* Statistics cards */
+.calendarContainer .ant-statistic-title {
+  font-size: 12px;
+  color: #666;
+}
+
+.calendarContainer .ant-statistic-content {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Modal styles */
+.modalEmpty {
+  text-align: center;
+  padding: 40px;
+}
+
+.modalEmptyIcon {
+  font-size: 48px;
+  color: #d9d9d9;
+}
+
+.modalEmptyText {
+  margin-top: 16px;
+}
+
+.eventMeta {
+  margin-top: 4px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .calendarContainer {
+    padding: 0 8px;
+  }
+
+  .calendarCell {
+    min-height: 60px;
+    padding: 2px;
+  }
+
+  .eventText {
+    font-size: 10px;
+  }
+
+  .scheduleTime {
+    font-size: 11px;
+  }
+
+  .scheduleTitle {
+    font-size: 12px;
+  }
+
+  .eventTitle {
+    font-size: 12px;
+  }
+}
+
+/* Time block styling */
+.timeBlockBadge {
+  background-color: #52c41a;
+  color: white;
+  font-size: 10px;
+  border-radius: 10px;
+  padding: 1px 6px;
+  margin-top: 2px;
+  display: inline-block;
+}
+
+/* Priority-based coloring */
+.priorityUrgent {
+  border-left: 3px solid #ff4d4f;
+}
+
+.priorityHigh {
+  border-left: 3px solid #fa8c16;
+}
+
+.priorityMedium {
+  border-left: 3px solid #1890ff;
+}
+
+.priorityLow {
+  border-left: 3px solid #52c41a;
+}
+
+/* Calendar month view customization */
+.taskCalendar .ant-picker-calendar-mode-month .ant-picker-calendar-date {
+  height: 100px;
+}
+
+.taskCalendar
+  .ant-picker-calendar-mode-month
+  .ant-picker-calendar-date-content {
+  height: 80px;
+  overflow: hidden;
+}
+
+/* Smooth animations */
+.calendarCell {
+  transition: all 0.3s ease;
+}
+
+.scheduleItem {
+  transition: all 0.2s ease;
+}
+
+.scheduleItem:hover {
+  background: rgba(24, 144, 255, 0.04);
+  border-radius: 4px;
+  padding: 4px;
+  margin: 2px -4px;
+}
+
+/* Loading states */
+.loadingOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+/* Custom scrollbar for timeline */
+.calendarContainer .ant-timeline::-webkit-scrollbar {
+  width: 4px;
+}
+
+.calendarContainer .ant-timeline::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 2px;
+}
+
+.calendarContainer .ant-timeline::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 2px;
+}
+
+.calendarContainer .ant-timeline::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}

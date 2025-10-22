@@ -1,0 +1,132 @@
+/* Dashboard Component Styles */
+
+.dashboardContainer {
+  padding: 24px 0;
+}
+
+.dashboardTitle {
+  margin-bottom: 24px;
+  font-size: 28px;
+}
+
+.statsRow {
+  margin-bottom: 32px;
+}
+
+.progressBar {
+  margin-top: 8px;
+}
+
+.cardFullHeight {
+  height: 400px;
+}
+
+.loadingContainer {
+  padding: 24px 0;
+  text-align: center;
+}
+
+.loadingText {
+  margin-top: 16px;
+}
+
+.task-meta-description {
+  font-size: 12px;
+  color: #666;
+}
+
+.due-date-today {
+  font-weight: bold;
+  color: #ff4d4f;
+}
+
+.due-date-normal {
+  font-weight: bold;
+  color: inherit;
+}
+
+.no-due-date {
+  color: #999;
+}
+
+.overdue-section {
+  margin-top: 16px;
+}
+
+.overdue-title {
+  color: #ff4d4f;
+  margin-bottom: 8px;
+}
+
+.overdue-text {
+  color: #ff4d4f;
+  font-weight: bold;
+}
+
+.overdue-more-text {
+  margin-top: 8px;
+  color: #666;
+}
+
+.task-item-padding {
+  padding: 4px 0;
+}
+
+.analytics-section {
+  margin-top: 24px;
+}
+
+.avatar-priority {
+  font-size: 12px;
+}
+
+.welcomeCard {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.welcomeContent h2 {
+  margin-bottom: 16px;
+  color: #1890ff;
+}
+
+.welcomeContent p {
+  margin-bottom: 16px;
+  color: #666;
+}
+
+.welcomeActions {
+  text-align: left;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.welcomeActions p {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.welcomeActions ul {
+  margin-left: 20px;
+}
+
+.welcomeActions li {
+  margin-bottom: 4px;
+  color: #666;
+}
+
+.aiAssistantButton {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.aiAssistantButton:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}

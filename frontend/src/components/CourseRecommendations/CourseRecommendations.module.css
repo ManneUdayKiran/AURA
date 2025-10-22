@@ -1,0 +1,100 @@
+.container {
+  margin-top: 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 16px;
+  padding: 24px;
+  color: white;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.header h4 {
+  color: white !important;
+  margin-bottom: 8px;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.courseCard {
+  height: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.courseCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.courseImage {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.placeholderImage {
+  width: 100%;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.courseContent {
+  padding: 8px 0;
+}
+
+.typeTag {
+  margin-bottom: 8px;
+}
+
+.courseTitle {
+  margin-top: 8px !important;
+  margin-bottom: 12px !important;
+  min-height: 50px;
+  font-size: 16px !important;
+  line-height: 1.4;
+}
+
+.courseDescription {
+  margin-bottom: 16px !important;
+  min-height: 44px;
+  color: rgba(0, 0, 0, 0.65);
+}
+
+.courseMeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.enrollButton {
+  margin-top: 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  height: 40px;
+  font-weight: 500;
+}
+
+.enrollButton:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+.footer {
+  margin-top: 24px;
+  text-align: center;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer span {
+  color: rgba(255, 255, 255, 0.8);
+}
